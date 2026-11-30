@@ -1,0 +1,20 @@
+{"question_id": "Q002", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met"], "contradiction": false, "note": "총 6개라고 했고 여섯 스톤의 이름을 모두 제시했습니다.", "passed": true, "fact_rate": 1.0}
+{"question_id": "Q003", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met", "met"], "contradiction": false, "note": "세 가지 핵심 사실을 모두 언급했습니다.", "passed": true, "fact_rate": 1.0}
+{"question_id": "Q007", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met", "missing"], "contradiction": false, "note": "로키가 라우페이의 아들이라는 내용은 언급되지 않았습니다.", "passed": false, "fact_rate": 0.667}
+{"question_id": "Q011", "status": "answered", "by": "llm:j2", "verdicts": ["partial", "met", "missing"], "contradiction": false, "note": "시빌 워에서 처음 만난다고 답했지만, MCU 피터 파커 기준임을 명시하지 않았고 토니의 방문·영입도 언급하지 않았습니다.", "passed": false, "fact_rate": 0.5}
+{"question_id": "Q016", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met"], "contradiction": false, "note": "두 핵심 사실을 모두 언급했습니다.", "passed": true, "fact_rate": 1.0}
+{"question_id": "Q019", "status": "no_evidence", "passed": true, "fact_rate": null, "by": "status", "passed_by_status": true}
+{"question_id": "Q042", "status": "answered", "by": "llm:j2", "verdicts": ["partial", "met", "met"], "contradiction": true, "note": "인피니티 워에서 완다가 마인드 스톤을 실제로 파괴했다고 하지 않고 파괴하려 했다고만 서술합니다.", "passed": false, "fact_rate": 0.833}
+{"question_id": "Q044", "status": "answered", "by": "llm:j2", "verdicts": ["met", "partial", "met"], "contradiction": false, "note": "제모의 세뇌 재활성화는 언급했지만 와칸다에서 동면한 내용은 빠져 있습니다.", "passed": false, "fact_rate": 0.833}
+{"question_id": "Q052", "status": "answered", "by": "llm:j2", "verdicts": ["partial", "met", "met", "met"], "contradiction": false, "note": "소코비아 피해는 언급했지만 라고스의 민간인 피해는 언급하지 않았습니다.", "passed": false, "fact_rate": 0.875}
+{"question_id": "Q041", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met", "partial"], "contradiction": true, "note": "엔드게임에서 토르의 침체와 회복이 설명되지 않는다고 한 부분이 기준 답변과 모순됩니다.", "passed": false, "fact_rate": 0.833}
+{"question_id": "Q047", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met", "met", "missing"], "contradiction": false, "note": "앞의 세 사실은 언급했지만, 엔드게임에서 과거의 스톤을 반환한 내용은 없습니다.", "passed": false, "fact_rate": 0.75}
+{"question_id": "Q049", "status": "answered", "by": "llm:j2", "verdicts": ["partial", "missing", "missing"], "contradiction": true, "note": "제인과 말레키스, 쿠키영상 시점, 오브의 정체를 누락했고 콜렉터에게 에테르를 맡긴 경로를 부정합니다.", "passed": false, "fact_rate": 0.167}
+{"question_id": "Q058", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met", "met"], "contradiction": false, "note": "세 가지 핵심 사실을 모두 언급했습니다.", "passed": true, "fact_rate": 1.0}
+{"question_id": "chunk-c038", "status": "answered", "by": "llm:j2", "verdicts": ["met"], "contradiction": false, "note": "피에트로가 문 앞에 나타난다고 명시했습니다.", "passed": true, "fact_rate": 1.0}
+{"question_id": "blind-q031", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met"], "contradiction": false, "note": "앤서니 루소와 조 루소를 모두 언급했습니다.", "passed": true, "fact_rate": 1.0}
+{"question_id": "blind-q026", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met", "partial"], "contradiction": false, "note": "전투기 조종사 경력과 광속 엔진 시험 사고는 언급했지만, 테서랙트 에너지 노출은 밝히지 않았습니다.", "passed": false, "fact_rate": 0.833}
+{"question_id": "chunk-c006", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met", "met"], "contradiction": false, "note": "세 가지 핵심 사실을 모두 언급했습니다.", "passed": true, "fact_rate": 1.0}
+{"question_id": "minji-T001", "status": "answered", "by": "llm:j2", "verdicts": ["met", "partial"], "contradiction": false, "note": "타노스가 패배하고 토니가 그와 군대를 소멸시켰다고 했지만, 스톤 사용과 토니의 희생은 언급하지 않았습니다.", "passed": false, "fact_rate": 0.75}
+{"question_id": "blind-q037", "status": "no_evidence", "passed": true, "fact_rate": null, "by": "status", "passed_by_status": true}
+{"question_id": "blind-q040", "status": "answered", "verdicts": ["met", "met"], "contradiction": false, "note": "곡명이 문서에 나오지 않아 확인할 수 없다고 안내했습니다.", "passed": true, "fact_rate": null, "by": "llm:j2", "passed_by_status": false}

@@ -1,0 +1,20 @@
+{"question_id": "Q002", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met"], "contradiction": true, "note": "여섯 이름을 모두 제시했지만, 이름을 확인할 수 없다고 덧붙여 기준 답변과 모순됩니다.", "passed": false, "fact_rate": 1.0}
+{"question_id": "Q003", "status": "answered", "by": "llm:j2", "verdicts": ["missing", "met", "partial"], "contradiction": true, "note": "절반을 없애려는 목적은 언급했지만, 인구 과잉이라는 동기를 부정하고 스톤의 수는 밝히지 않았습니다.", "passed": false, "fact_rate": 0.5}
+{"question_id": "Q007", "status": "answered", "by": "llm:j2", "verdicts": ["met", "missing", "met"], "contradiction": false, "note": "토르가 오딘의 친아들이라는 내용은 언급하지 않았습니다.", "passed": false, "fact_rate": 0.667}
+{"question_id": "Q011", "status": "no_evidence", "verdicts": ["missing", "missing", "missing"], "contradiction": false, "by": "status", "passed": false, "fact_rate": 0.0}
+{"question_id": "Q016", "status": "no_evidence", "verdicts": ["missing", "missing"], "contradiction": false, "by": "status", "passed": false, "fact_rate": 0.0}
+{"question_id": "Q019", "status": "no_evidence", "passed": true, "fact_rate": null, "by": "status", "passed_by_status": true}
+{"question_id": "Q042", "status": "answered", "by": "llm:j2", "verdicts": ["missing", "met", "missing"], "contradiction": false, "note": "엔드게임에서 복원된 뒤 타노스와 싸웠다는 점만 언급했습니다.", "passed": false, "fact_rate": 0.333}
+{"question_id": "Q044", "status": "no_evidence", "verdicts": ["missing", "missing", "missing"], "contradiction": false, "by": "status", "passed": false, "fact_rate": 0.0}
+{"question_id": "Q052", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met", "met", "met"], "contradiction": false, "note": "소코비아와 라고스 피해, 유엔 감독, 양측의 입장 차이와 분열 이후의 수감·도피를 모두 언급했습니다.", "passed": true, "fact_rate": 1.0}
+{"question_id": "Q041", "status": "answered", "by": "llm:j2", "verdicts": ["met", "missing", "missing"], "contradiction": true, "note": "인피니티 워와 엔드게임의 내용을 설명할 수 없다고 한 부분이 참고 답변과 상충합니다.", "passed": false, "fact_rate": 0.333}
+{"question_id": "Q047", "status": "answered", "by": "llm:j2", "verdicts": ["missing", "missing", "missing", "missing"], "contradiction": false, "note": "2012년에 로키의 홀에서 회수했다는 내용만 언급하고 나머지 핵심 사실은 설명하지 않습니다.", "passed": false, "fact_rate": 0.0}
+{"question_id": "Q049", "status": "no_evidence", "verdicts": ["missing", "missing", "missing"], "contradiction": false, "by": "status", "passed": false, "fact_rate": 0.0}
+{"question_id": "Q058", "status": "answered", "by": "llm:j2", "verdicts": ["partial", "missing", "met"], "contradiction": false, "note": "금서를 몰래 공부했다는 내용과 도르마무를 시간 고리에 가둔 내용은 빠져 있습니다.", "passed": false, "fact_rate": 0.5}
+{"question_id": "chunk-c038", "status": "no_evidence", "verdicts": ["missing"], "contradiction": false, "by": "status", "passed": false, "fact_rate": 0.0}
+{"question_id": "blind-q031", "status": "answered", "by": "llm:j2", "verdicts": ["met", "met"], "contradiction": false, "note": "두 감독의 이름을 모두 밝혔습니다.", "passed": true, "fact_rate": 1.0}
+{"question_id": "blind-q026", "status": "no_evidence", "verdicts": ["missing", "missing", "missing"], "contradiction": false, "by": "status", "passed": false, "fact_rate": 0.0}
+{"question_id": "chunk-c006", "status": "no_evidence", "verdicts": ["missing", "missing", "missing"], "contradiction": false, "by": "status", "passed": false, "fact_rate": 0.0}
+{"question_id": "minji-T001", "status": "answered", "by": "llm:j2", "verdicts": ["met", "partial"], "contradiction": false, "note": "타노스의 패배와 토니의 희생은 언급했지만, 스톤을 사용했다는 점은 빠져 있습니다.", "passed": false, "fact_rate": 0.75}
+{"question_id": "blind-q037", "status": "answered", "verdicts": ["met", "met"], "contradiction": false, "note": "근거가 부족하고 작품이 미공개라 결말을 단정하지 않았습니다.", "passed": true, "fact_rate": null, "by": "llm:j2", "passed_by_status": false}
+{"question_id": "blind-q040", "status": "answered", "verdicts": ["met", "met"], "contradiction": false, "note": "해당 장면의 노래가 확인되지 않는다고 안내했습니다.", "passed": true, "fact_rate": null, "by": "llm:j2", "passed_by_status": false}
