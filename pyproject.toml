@@ -29,11 +29,11 @@ dev = [
 #   rerank       : CPU · macOS(MPS) 용. Linux · Windows 는 PyTorch CPU 저장소, macOS 는 PyPI 에서 torch 를 받는다
 #   rerank-cu128 : NVIDIA GPU 용. Linux · Windows 는 CUDA 12.8 torch, macOS 는 PyPI torch 로 대신한다
 rerank = [
-    "sentence-transformers==5.2.0",
+    "sentence-transformers==6.3.0",
     "torch==2.11.0",
 ]
 rerank-cu128 = [
-    "sentence-transformers==5.2.0",
+    "sentence-transformers==6.3.0",
     "torch==2.11.0",
 ]
 
