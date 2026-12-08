@@ -1,25 +1,25 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 resolution-markers = [
     "(python_full_version >= '3.15' and sys_platform == 'linux' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')",
-    "(python_full_version == '3.14.*' and sys_platform == 'linux' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')",
-    "(python_full_version < '3.14' and sys_platform == 'linux' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version < '3.14' and sys_platform == 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')",
     "python_full_version >= '3.15' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128'",
-    "python_full_version == '3.14.*' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128'",
-    "python_full_version < '3.14' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128'",
     "(python_full_version >= '3.15' and sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128')",
-    "(python_full_version == '3.14.*' and sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128')",
-    "(python_full_version < '3.14' and sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version < '3.14' and sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128')",
     "python_full_version >= '3.15' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
-    "python_full_version == '3.14.*' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
-    "python_full_version < '3.14' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
     "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
+    "(python_full_version == '3.14.*' and sys_platform == 'linux' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')",
+    "python_full_version == '3.14.*' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128'",
+    "(python_full_version == '3.14.*' and sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128')",
+    "python_full_version == '3.14.*' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
     "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
     "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
     "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
+    "(python_full_version < '3.14' and sys_platform == 'linux' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version < '3.14' and sys_platform == 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')",
+    "python_full_version < '3.14' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128'",
+    "(python_full_version < '3.14' and sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128') or (python_full_version < '3.14' and sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128')",
+    "python_full_version < '3.14' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
     "python_full_version < '3.14' and sys_platform == 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
     "python_full_version < '3.14' and sys_platform == 'emscripten' and extra != 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
     "python_full_version < '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'group-13-ax-rag-cinema-rerank' and extra != 'group-13-ax-rag-cinema-rerank-cu128'",
@@ -197,7 +197,7 @@ version = "4.16.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "idna" },
-    { name = "typing-extensions", marker = "python_full_version < '3.15' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz", hash = "sha256:59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb", size = 310971, upload-time = "2026-11-01T11:20:07.282Z" }
 wheels = [
@@ -368,18 +368,18 @@ dev = [
 ]
 rerank = [
     { name = "sentence-transformers" },
-    { name = "torch", version = "2.11.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank') or (sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "torch", version = "2.11.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank') or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
     { name = "torch", version = "2.11.0+cpu", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank') or (sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank') or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
 ]
 rerank-cu128 = [
     { name = "sentence-transformers" },
-    { name = "torch", version = "2.11.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "torch", version = "2.11.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
     { name = "torch", version = "2.11.0+cu128", source = { registry = "https://download.pytorch.org/whl/cu128" }, marker = "(sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "fastapi", specifier = ">=0.165.0" },
+    { name = "fastapi", specifier = ">=0.165.1" },
     { name = "httpx", specifier = ">=0.28" },
     { name = "langchain", specifier = ">=1.5.2" },
     { name = "langchain-community", specifier = ">=0.4.2" },
@@ -700,7 +700,7 @@ wheels = [
 
 [[package]]
 name = "fastapi"
-version = "0.165.0"
+version = "0.165.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -711,9 +711,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/27/f9/e7820ef181026fea100bde02d811445bf8e883362d7092b6928767147056/fastapi-0.165.0.tar.gz", hash = "sha256:dd94d4128319c1e1d50535ab023ab698f850a4d2822f0e181747b46f4ff3c0ab", size = 557984, upload-time = "2026-11-18T19:15:37.076Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/06/01d4248ce9aa478969328411e9028c04b07df549239f720457e0a3e8c7a7/fastapi-0.165.1.tar.gz", hash = "sha256:d8c10e536963d61a40379cc9e7e3dc677b4be27061aa4c8b5332dea7ec30c4a8", size = 558685, upload-time = "2026-12-03T13:11:39.62Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c4/c1/3b74c030262a1b38b1fee180f80b4007bbc11c9ac12028cb18c7bcecaec9/fastapi-0.165.0-py3-none-any.whl", hash = "sha256:896f48462042bb4f162147eb8fac7e858753dc1f486765709baf105d70e4fc5b", size = 159475, upload-time = "2026-11-18T19:15:35.345Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/f7/7b5ee0a6b83e48196f2b7c7f407c917dbaa5996f37e91aa29e4c0f258fe7/fastapi-0.165.1-py3-none-any.whl", hash = "sha256:67064692e45839910709f7d39e1ebaafcc7af022e3b2e1d3a80eea6baceb3c8b", size = 159878, upload-time = "2026-12-03T13:11:38.202Z" },
 ]
 
 [[package]]
@@ -952,11 +952,11 @@ name = "httpx2"
 version = "2.16.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "anyio", marker = "sys_platform != 'emscripten' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
-    { name = "httpcore2", marker = "sys_platform != 'emscripten' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
-    { name = "httpx2-jsfetch", marker = "sys_platform == 'emscripten' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "anyio", marker = "sys_platform != 'emscripten'" },
+    { name = "httpcore2", marker = "sys_platform != 'emscripten'" },
+    { name = "httpx2-jsfetch", marker = "sys_platform == 'emscripten'" },
     { name = "idna" },
-    { name = "truststore", marker = "sys_platform != 'emscripten' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "truststore", marker = "sys_platform != 'emscripten'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/1c/77/6515121dc5ac3c743ad1bff5afe635bcd1a3f23cc40db3c5c89f7d02917d/httpx2-2.16.2.tar.gz", hash = "sha256:748b615678f07d8e3b183efe81ad13b655ca88bfc56ce4589219b2d442860574", size = 103370, upload-time = "2026-11-16T10:12:20.49Z" }
 wheels = [
@@ -980,7 +980,7 @@ dependencies = [
     { name = "click" },
     { name = "filelock" },
     { name = "fsspec" },
-    { name = "hf-xet", marker = "platform_machine == 'AMD64' or platform_machine == 'ARM64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "hf-xet", marker = "platform_machine == 'AMD64' or platform_machine == 'ARM64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'" },
     { name = "httpx2" },
     { name = "packaging" },
     { name = "pyyaml" },
@@ -1335,7 +1335,7 @@ dependencies = [
     { name = "anyio" },
     { name = "distro" },
     { name = "httpx2" },
-    { name = "orjson", marker = "platform_python_implementation != 'PyPy' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "orjson", marker = "platform_python_implementation != 'PyPy'" },
     { name = "packaging" },
     { name = "pydantic" },
     { name = "requests" },
@@ -1710,7 +1710,7 @@ version = "2.4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ast-serialize" },
-    { name = "librt", marker = "platform_python_implementation != 'PyPy' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "librt", marker = "platform_python_implementation != 'PyPy'" },
     { name = "mypy-extensions" },
     { name = "pathspec" },
     { name = "typing-extensions" },
@@ -2135,7 +2135,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
     { name = "python-dateutil" },
-    { name = "tzdata", marker = "sys_platform == 'emscripten' or sys_platform == 'win32' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "tzdata", marker = "sys_platform == 'emscripten' or sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/17/ca/24c6bc92aca3d366146358e47f1d374c0e1a50763ef226fc71eff20a63fb/pandas-3.1.1.tar.gz", hash = "sha256:05fed3e3b7c99b226f160e29d7d6cb7ef39638c758cbfe42b3f24ba34f04b859", size = 5936163, upload-time = "2026-11-04T15:08:01.994Z" }
 wheels = [
@@ -2372,7 +2372,7 @@ name = "psycopg"
 version = "3.3.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "tzdata", marker = "sys_platform == 'win32' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/b4/74/ff710399dfa9fe9b546c2f5a05ea2f9b9d1dc2145c0b59e53a3fa2013679/psycopg-3.3.9.tar.gz", hash = "sha256:87c1d85c3e0e88e811d3c0b3808f947bd967c6faf34af6cd86fd021f77793d6c", size = 171122, upload-time = "2026-11-12T09:04:06.548Z" }
 wheels = [
@@ -2381,7 +2381,7 @@ wheels = [
 
 [package.optional-dependencies]
 binary = [
-    { name = "psycopg-binary", marker = "implementation_name != 'pypy' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "psycopg-binary", marker = "implementation_name != 'pypy'" },
 ]
 pool = [
     { name = "psycopg-pool" },
@@ -2616,7 +2616,7 @@ name = "pytest"
 version = "9.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
@@ -3054,7 +3054,7 @@ dependencies = [
     { name = "huggingface-hub" },
     { name = "scikit-learn" },
     { name = "scipy" },
-    { name = "torch", version = "2.11.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "torch", version = "2.11.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank') or (sys_platform != 'linux' and sys_platform != 'win32' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
     { name = "torch", version = "2.11.0+cpu", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank') or (sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank') or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
     { name = "torch", version = "2.11.0+cu128", source = { registry = "https://download.pytorch.org/whl/cu128" }, marker = "(sys_platform == 'linux' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (sys_platform == 'win32' and extra == 'group-13-ax-rag-cinema-rerank-cu128') or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
     { name = "tqdm" },
@@ -3402,7 +3402,7 @@ name = "tqdm"
 version = "4.70.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/0d/ea/b2a5bd54b28a324dae8211928b2d730b6547500342c7e6c6dea08bd0a485/tqdm-4.70.1.tar.gz", hash = "sha256:cefd0eca11b2a37a3aee776544d4f4ae913f02688135b5556b8788dfa474afc4", size = 171846, upload-time = "2026-09-11T07:25:16.601Z" }
 wheels = [
@@ -3459,7 +3459,7 @@ version = "0.29.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-13-ax-rag-cinema-rerank' and extra == 'group-13-ax-rag-cinema-rerank-cu128')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "pydantic" },
     { name = "rich" },
     { name = "shellingham" },
